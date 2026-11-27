@@ -5,9 +5,11 @@
 <h1 align="center">Toolkoa</h1>
 
 <p align="center">
-  Unas 300 herramientas web que funcionan <b>enteras en tu navegador</b>: tus archivos no salen de tu dispositivo.<br/>
+  265 herramientas web que funcionan <b>enteras en tu navegador</b>: tus archivos no salen de tu dispositivo.<br/>
   <a href="https://toolkoa.com"><b>toolkoa.com</b></a>
 </p>
+
+<p align="center"><img src="img/toolkoa.png" alt="Toolkoa" width="100%" /></p>
 
 > Este repositorio es un **escaparate** del proyecto. El código fuente es privado porque Toolkoa es un producto que quiero monetizar.
 
